@@ -1,0 +1,1610 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackageClass xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Version>2.0</Version>
+  <Groups>
+    <Items>
+      <GroupItem Name="Default">
+        <ParentGroup />
+        <DisplayName>Default</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>Default</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\plugins\Windows\FritzBox.dll</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{57ebed0a-8520-4beb-8f9c-63156e08e65e}-FritzBox.dll</ZipFileName>
+              <DestinationFilename>%Plugins%\Windows\FritzBox.dll</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\language\strings_de.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7fa47dc5-9433-4a30-a904-b329f40ed505}-strings_de.xml</ZipFileName>
+              <DestinationFilename>%Language%\FritzBox Manager\strings_de.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\language\strings_en-US.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b6566418-c386-4bee-8235-bee8a24ea8c2}-strings_en-US.xml</ZipFileName>
+              <DestinationFilename>%Language%\FritzBox Manager\strings_en-US.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\language\strings_en-GB.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5091105c-c09a-4640-b63b-cb74e48ec1de}-strings_en-GB.xml</ZipFileName>
+              <DestinationFilename>%Language%\FritzBox Manager\strings_en-GB.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\language\strings_es.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ab6668fa-1f77-4402-95e3-01af37e67df9}-strings_es.xml</ZipFileName>
+              <DestinationFilename>%Language%\FritzBox Manager\strings_es.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\language\strings_fr.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{bee3b1f9-bdd1-481f-9797-df1ce4ed1845}-strings_fr.xml</ZipFileName>
+              <DestinationFilename>%Language%\FritzBox Manager\strings_fr.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\language\strings_it.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{075468d2-1409-40e4-ae17-58b8de4c3412}-strings_it.xml</ZipFileName>
+              <DestinationFilename>%Language%\FritzBox Manager\strings_it.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\language\strings_nl.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{52fcc12d-53f9-4c30-89c5-7688abc62e25}-strings_nl.xml</ZipFileName>
+              <DestinationFilename>%Language%\FritzBox Manager\strings_nl.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\language\strings_ru.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{bc4fc1c1-3db6-451f-a0e7-19a24efe328a}-strings_ru.xml</ZipFileName>
+              <DestinationFilename>%Language%\FritzBox Manager\strings_ru.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\language\strings_el.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{69a173f6-b15e-46d3-89f5-f6bae0253408}-strings_el.xml</ZipFileName>
+              <DestinationFilename>%Language%\FritzBox Manager\strings_el.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\base\speexdec.exe</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{75772874-2d7a-4693-a52a-dc0c90d62df9}-speexdec.exe</ZipFileName>
+              <DestinationFilename>%Base%\speexdec.exe</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="Titan Skin">
+        <ParentGroup />
+        <DisplayName>Titan skin</DisplayName>
+        <DefaulChecked>false</DefaulChecked>
+        <Description>Titan skin</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\Skin\Titan\FritzManager.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{549b8877-a269-4649-ba7e-7f1733c3954f}-FritzManager.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\FritzManager.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\Skin\Titan\Media\hover_FritzBox.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9abe1781-b406-47dc-84de-4e75ff0c671f}-hover_FritzBox.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\hover_FritzBox.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\Skin\Titan\Media\FritzBox\Call_in.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b9853b49-c281-45ac-a6c0-a7a2df4e0517}-Call_in.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\FritzBox\Call_in.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\Skin\Titan\Media\FritzBox\CallMonitor.Missing.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5b30a71c-b824-4532-a6cf-90b6482a0519}-CallMonitor.Missing.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\FritzBox\CallMonitor.Missing.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\Skin\Titan\Media\FritzBox\CallMonitor.Unknown.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{bef34155-5120-42d7-99bc-4b8f430c87f4}-CallMonitor.Unknown.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\FritzBox\CallMonitor.Unknown.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\Skin\Titan\Media\FritzBox\Call_out.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b4a75e87-01b2-454b-9792-e92aad9a5dad}-Call_out.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\FritzBox\Call_out.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\Skin\Titan\Media\FritzBox\Call_unanswered.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c6aeedd6-e304-4b63-bf60-1b55a20ace28}-Call_unanswered.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\FritzBox\Call_unanswered.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Titan\Media\FritzBox\Phone_Icon_Home.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{dbd399a7-a5a3-49f8-ad27-12925a5fee28}-Phone_Icon_Home.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\FritzBox\Phone_Icon_Home.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Titan\Media\FritzBox\Phone_Icon_Mobile.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{af5034e9-5b39-4cb1-b4cb-761373c5d022}-Phone_Icon_Mobile.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\FritzBox\Phone_Icon_Mobile.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Titan\Media\FritzBox\Phone_Icon_Work.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8e26b36d-f31b-48cb-b1fa-c0e82a6850e9}-Phone_Icon_Work.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\FritzBox\Phone_Icon_Work.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Titan\common.facade.fritz.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0b10f68f-424a-4649-b4c5-c552862d6a70}-common.facade.fritz.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\common.facade.fritz.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Titan\common.fritz.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3c9f92a6-9b66-44ba-84f8-fece835debd8}-common.fritz.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\common.fritz.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Titan\Media\FritzBox\DefaultInboxBig.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6cc94ab4-e999-4759-ae57-273f2ce126d0}-DefaultInboxBig.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\DefaultInboxBig.png</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="Blue3 Skin">
+        <ParentGroup />
+        <DisplayName>Blue3 skin</DisplayName>
+        <DefaulChecked>false</DefaulChecked>
+        <Description>Blue3 skin</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\Skin\Blue3\FritzManager.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{549b8877-a269-4649-ba7e-7f1733c3954f}-FritzManager.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\FritzManager.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\Skin\Blue3\Media\hover_FritzBox.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9abe1781-b406-47dc-84de-4e75ff0c671f}-hover_FritzBox.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\hover_FritzBox.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\Skin\Blue3\Media\FritzBox\Call_in.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b9853b49-c281-45ac-a6c0-a7a2df4e0517}-Call_in.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\FritzBox\Call_in.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\Skin\Blue3\Media\FritzBox\CallMonitor.Missing.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5b30a71c-b824-4532-a6cf-90b6482a0519}-CallMonitor.Missing.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\FritzBox\CallMonitor.Missing.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\Skin\Blue3\Media\FritzBox\CallMonitor.Unknown.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{bef34155-5120-42d7-99bc-4b8f430c87f4}-CallMonitor.Unknown.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\FritzBox\CallMonitor.Unknown.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\Skin\Blue3\Media\FritzBox\Call_out.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b4a75e87-01b2-454b-9792-e92aad9a5dad}-Call_out.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\FritzBox\Call_out.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\Skin\Blue3\Media\FritzBox\Call_unanswered.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c6aeedd6-e304-4b63-bf60-1b55a20ace28}-Call_unanswered.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\FritzBox\Call_unanswered.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Blue3\Media\FritzBox\Phone_Icon_Home.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{dbd399a7-a5a3-49f8-ad27-12925a5fee28}-Phone_Icon_Home.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\FritzBox\Phone_Icon_Home.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Blue3\Media\FritzBox\Phone_Icon_Mobile.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{af5034e9-5b39-4cb1-b4cb-761373c5d022}-Phone_Icon_Mobile.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\FritzBox\Phone_Icon_Mobile.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Blue3\Media\FritzBox\Phone_Icon_Work.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8e26b36d-f31b-48cb-b1fa-c0e82a6850e9}-Phone_Icon_Work.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\FritzBox\Phone_Icon_Work.png</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="Maya Skin">
+        <ParentGroup />
+        <DisplayName>Maya skin</DisplayName>
+        <DefaulChecked>false</DefaulChecked>
+        <Description>Maya skin</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Maya\FritzManager.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{bd1d08dd-5aab-41c5-aaaa-0f86df136b3e}-FritzManager.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Maya\FritzManager.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Maya\Media\hover_FritzBox.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{cfbc1123-2404-405b-a58c-ff992bc6a85e}-hover_FritzBox.png</ZipFileName>
+              <DestinationFilename>%Skin%\Maya\Media\hover_FritzBox.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Maya\Media\FritzBox\Call_in.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f712793c-4db3-4361-8188-50d2e79d0141}-Call_in.png</ZipFileName>
+              <DestinationFilename>%Skin%\Maya\Media\FritzBox\Call_in.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Maya\Media\FritzBox\CallMonitor.Missing.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2664176d-d8ac-4146-b7b8-b9d0b45a99fe}-CallMonitor.Missing.png</ZipFileName>
+              <DestinationFilename>%Skin%\Maya\Media\FritzBox\CallMonitor.Missing.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Maya\Media\FritzBox\CallMonitor.Unknown.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{32126baf-2fed-4dce-82f2-9a7c19f23a6a}-CallMonitor.Unknown.png</ZipFileName>
+              <DestinationFilename>%Skin%\Maya\Media\FritzBox\CallMonitor.Unknown.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Maya\Media\FritzBox\Call_out.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{16014020-e322-4592-883a-8077f2ff669a}-Call_out.png</ZipFileName>
+              <DestinationFilename>%Skin%\Maya\Media\FritzBox\Call_out.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Maya\Media\FritzBox\Call_unanswered.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4ad393e9-cd98-4308-a057-35bc20356c3f}-Call_unanswered.png</ZipFileName>
+              <DestinationFilename>%Skin%\Maya\Media\FritzBox\Call_unanswered.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Maya\Media\FritzBox\Phone_Icon_Home.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{060254bc-80f3-41f2-9ad1-8949605d2d96}-Phone_Icon_Home.png</ZipFileName>
+              <DestinationFilename>%Skin%\Maya\Media\FritzBox\Phone_Icon_Home.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Maya\Media\FritzBox\Phone_Icon_Mobile.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{54ffb839-fc3a-4e44-ad30-68dc37e34343}-Phone_Icon_Mobile.png</ZipFileName>
+              <DestinationFilename>%Skin%\Maya\Media\FritzBox\Phone_Icon_Mobile.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Maya\Media\FritzBox\Phone_Icon_Work.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1f2f132b-37d1-4973-9930-313b101d69e2}-Phone_Icon_Work.png</ZipFileName>
+              <DestinationFilename>%Skin%\Maya\Media\FritzBox\Phone_Icon_Work.png</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="Black &amp; White Skin">
+        <ParentGroup />
+        <DisplayName>Black &amp; White skin</DisplayName>
+        <DefaulChecked>false</DefaulChecked>
+        <Description>Black &amp; White skin</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Black &amp; White\FritzManager.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{06a88d2f-6632-420d-9d7c-6e9e3f71e0ac}-FritzManager.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Black &amp; White\FritzManager.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Black &amp; White\Media\hover_FritzBox.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{946655ee-90ac-4a79-be74-64d89926bc50}-hover_FritzBox.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black &amp; White\Media\hover_FritzBox.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Black &amp; White\Media\FritzBox\Call_in.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{080c6b7a-12aa-48b3-b731-f0ed2f8e2607}-Call_in.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black &amp; White\Media\FritzBox\Call_in.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Black &amp; White\Media\FritzBox\CallMonitor.Missing.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{11764620-804b-47ef-b365-da95d3267c25}-CallMonitor.Missing.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black &amp; White\Media\FritzBox\CallMonitor.Missing.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Black &amp; White\Media\FritzBox\CallMonitor.Unknown.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{14dac500-29df-49d2-be9b-1475a066bfd3}-CallMonitor.Unknown.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black &amp; White\Media\FritzBox\CallMonitor.Unknown.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Black &amp; White\Media\FritzBox\Call_out.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{21c6c2d3-abeb-4b84-aa0d-8459eec004a3}-Call_out.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black &amp; White\Media\FritzBox\Call_out.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Black &amp; White\Media\FritzBox\Call_unanswered.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{263423d9-8c49-4a9a-b8cd-a32a7a9f8003}-Call_unanswered.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black &amp; White\Media\FritzBox\Call_unanswered.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Black &amp; White\Media\FritzBox\Phone_Icon_Home.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4d5349a5-5a63-4f43-8d28-ff250e7262d3}-Phone_Icon_Home.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black &amp; White\Media\FritzBox\Phone_Icon_Home.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Black &amp; White\Media\FritzBox\Phone_Icon_Mobile.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4bd6fc4f-eb76-42aa-848a-b96b98707e79}-Phone_Icon_Mobile.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black &amp; White\Media\FritzBox\Phone_Icon_Mobile.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Black &amp; White\Media\FritzBox\Phone_Icon_Work.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8b579874-f5c7-4c05-a59d-ce9da234d8bf}-Phone_Icon_Work.png</ZipFileName>
+              <DestinationFilename>%Skin%\Black &amp; White\Media\FritzBox\Phone_Icon_Work.png</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="Default Skin">
+        <ParentGroup>Default</ParentGroup>
+        <DisplayName>Default skin</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>Default skin</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Default\FritzManager.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7a198de2-7b65-4188-9b07-c6f5de1c9382}-FritzManager.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Default\FritzManager.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Default\Media\hover_FritzBox.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f46cf7dc-30cf-4bc9-a931-177edf880f81}-hover_FritzBox.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\hover_FritzBox.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Default\Media\FritzBox\Call_in.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0c1d094d-2d97-4f5f-9add-ee6a9304c6af}-Call_in.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\FritzBox\Call_in.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Default\Media\FritzBox\CallMonitor.Missing.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d805a43a-0724-4988-b1be-36ee2659faeb}-CallMonitor.Missing.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\FritzBox\CallMonitor.Missing.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Default\Media\FritzBox\CallMonitor.Unknown.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ebca0dcb-1b77-4092-adf6-6347c91d54a3}-CallMonitor.Unknown.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\FritzBox\CallMonitor.Unknown.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Default\Media\FritzBox\Call_out.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{bed7bea4-1a1e-4c0d-a93c-148a7afdac28}-Call_out.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\FritzBox\Call_out.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Default\Media\FritzBox\Call_unanswered.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{919d41a8-3e27-493b-b38f-8c48f48de4d1}-Call_unanswered.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\FritzBox\Call_unanswered.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Default\Media\FritzBox\Phone_Icon_Home.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{bedbcbc3-87c5-424e-b26a-8214c0ccf7f3}-Phone_Icon_Home.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\FritzBox\Phone_Icon_Home.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Default\Media\FritzBox\Phone_Icon_Mobile.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c502f313-820e-47f9-b1d4-4dfd58c4d982}-Phone_Icon_Mobile.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\FritzBox\Phone_Icon_Mobile.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Default\Media\FritzBox\Phone_Icon_Work.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b2abe65f-6530-4380-ad63-3bad453ef7bb}-Phone_Icon_Work.png</ZipFileName>
+              <DestinationFilename>%Skin%\Default\Media\FritzBox\Phone_Icon_Work.png</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="DefaultWide Skin">
+        <ParentGroup>Default</ParentGroup>
+        <DisplayName>DefaultWide skin</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>DefaultWide skin</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\DefaultWide\FritzManager.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b155a5f9-ccaa-4741-8c97-71507e8b0b61}-FritzManager.xml</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\FritzManager.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\DefaultWide\Media\hover_FritzBox.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{65596aa2-3696-43a6-a043-78d933a42601}-hover_FritzBox.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\hover_FritzBox.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\DefaultWide\Media\FritzBox\Call_in.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{fdbac602-9d35-4751-a164-78fbc8965069}-Call_in.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\FritzBox\Call_in.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\DefaultWide\Media\FritzBox\CallMonitor.Missing.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{725c8fa2-9881-4509-bc7c-783a2546735e}-CallMonitor.Missing.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\FritzBox\CallMonitor.Missing.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\DefaultWide\Media\FritzBox\CallMonitor.Unknown.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{403dc647-678e-40d2-8da7-d21427349b3d}-CallMonitor.Unknown.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\FritzBox\CallMonitor.Unknown.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\DefaultWide\Media\FritzBox\Call_out.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{eac02ba7-ae14-45a4-8351-1e618200f581}-Call_out.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\FritzBox\Call_out.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\DefaultWide\Media\FritzBox\Call_unanswered.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{097989bf-8d9d-4779-8677-6dea879c8cff}-Call_unanswered.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\FritzBox\Call_unanswered.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\DefaultWide\Media\hover_FritzBox.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5a68ff50-0430-42d7-b0a1-28f6f929e7b8}-hover_FritzBox.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\hover_FritzBox.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\DefaultWide\Media\FritzBox\Phone_Icon_Home.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7292fde3-bb23-413d-9a98-79b319332eab}-Phone_Icon_Home.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\FritzBox\Phone_Icon_Home.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\DefaultWide\Media\FritzBox\Phone_Icon_Mobile.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{60c4e6e9-ca33-4ce1-ba8a-e1fb4b6f0737}-Phone_Icon_Mobile.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\FritzBox\Phone_Icon_Mobile.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\DefaultWide\Media\FritzBox\Phone_Icon_Work.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2011ea30-6207-4c4f-8dc0-1d9a4114a04b}-Phone_Icon_Work.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\FritzBox\Phone_Icon_Work.png</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="Streamed MP Skin">
+        <ParentGroup />
+        <DisplayName>Streamed MP skin</DisplayName>
+        <DefaulChecked>false</DefaulChecked>
+        <Description>Streamed MP skin</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Streamed MP\Media\FritzBox\Phone_Icon_Home.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8ab0c9b4-7ff0-40a2-8bfd-df087808365d}-Phone_Icon_Home.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\FritzBox\Phone_Icon_Home.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Streamed MP\Media\FritzBox\Phone_Icon_Mobile.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9b80b980-8b07-4c56-a7c8-01224cde8ca9}-Phone_Icon_Mobile.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\FritzBox\Phone_Icon_Mobile.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Streamed MP\Media\FritzBox\Phone_Icon_Work.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ca228657-f8bf-468f-8437-ee3d484bd8e0}-Phone_Icon_Work.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\FritzBox\Phone_Icon_Work.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Streamed MP\Media\FritzBox\Call_in.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{80cbcea7-d918-4e23-8eaf-9f48b329dda6}-Call_in.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\FritzBox\Call_in.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Streamed MP\Media\FritzBox\Call_out.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f18c2d3c-d1d5-4a21-b753-e595f145e950}-Call_out.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\FritzBox\Call_out.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Streamed MP\Media\FritzBox\Call_unanswered.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{fd17ead8-4255-41ba-aec3-a4a8f77e66f8}-Call_unanswered.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\FritzBox\Call_unanswered.png</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="Avalon Skin">
+        <ParentGroup />
+        <DisplayName>Avalon Skin</DisplayName>
+        <DefaulChecked>false</DefaulChecked>
+        <Description>Avalon Skin</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Avalon\FritzManager.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{404d8fdb-c896-44ca-9ac0-24fb1f983bea}-FritzManager.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Avalon\FritzManager.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Avalon\Media\hover_fritzbox.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5608e907-1913-4aab-95f8-37f03a07f688}-hover_fritzbox.png</ZipFileName>
+              <DestinationFilename>%Skin%\Avalon\Media\hover_fritzbox.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Avalon\Media\FritzBox\CallMonitor.Missing.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ce2aa5d9-8992-4d0b-aa6f-4b276626aa25}-CallMonitor.Missing.png</ZipFileName>
+              <DestinationFilename>%Skin%\Avalon\Media\FritzBox\CallMonitor.Missing.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Avalon\Media\FritzBox\CallMonitor.Unknown.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d8a2f5dd-aad5-490e-a52a-303603d6cefb}-CallMonitor.Unknown.png</ZipFileName>
+              <DestinationFilename>%Skin%\Avalon\Media\FritzBox\CallMonitor.Unknown.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Avalon\Media\FritzBox\Call_out.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{53f6fb9c-b97b-4e65-82e0-e9d7e53cad40}-Call_out.png</ZipFileName>
+              <DestinationFilename>%Skin%\Avalon\Media\FritzBox\Call_out.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Avalon\Media\FritzBox\Phone_Icon_Home.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0b9bd34e-c724-4904-a458-0e13d58e8542}-Phone_Icon_Home.png</ZipFileName>
+              <DestinationFilename>%Skin%\Avalon\Media\FritzBox\Phone_Icon_Home.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Avalon\Media\FritzBox\Phone_Icon_Mobile.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{881911ca-f20d-4ea7-a91a-02657a48905d}-Phone_Icon_Mobile.png</ZipFileName>
+              <DestinationFilename>%Skin%\Avalon\Media\FritzBox\Phone_Icon_Mobile.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Avalon\Media\FritzBox\Phone_Icon_Work.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ef02bf45-aaf2-4b1c-b6f8-480a7d6764d5}-Phone_Icon_Work.png</ZipFileName>
+              <DestinationFilename>%Skin%\Avalon\Media\FritzBox\Phone_Icon_Work.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_release\skin\Avalon\Media\FritzBox\Call_unanswered.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c6205570-8488-48cf-86dc-e2933c9dde23}-Call_unanswered.png</ZipFileName>
+              <DestinationFilename>%Skin%\Avalon\Media\FritzBox\Call_unanswered.png</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+    </Items>
+  </Groups>
+  <Sections>
+    <Items>
+      <SectionItem Guid="a9379271-e277-43ed-a514-694331f2ce8d" Name="Welcome Screen" ConditionGroup="">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>Welcome to the Extension Installer for [Name]</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Description">
+              <Value>This will install [Name] version [Version] on your computer.
+It is recommended that you close all other applications before continuing.
+Click Next to continue or Cancel to exit Setup.</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Welcome Screen</PanelName>
+        <WizardButtonsEnum>NextCancel</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="058db9aa-36b6-44d0-9e86-04e73678f122" Name="Tree View Selector" ConditionGroup="">
+        <Params>
+          <Items>
+            <SectionParam Name="Header Title">
+              <Value>Additional Skin Support</Value>
+              <ValueType>String</ValueType>
+              <Description>Header title</Description>
+            </SectionParam>
+            <SectionParam Name="Header description">
+              <Value />
+              <ValueType>String</ValueType>
+              <Description>Description of section, shown in under section title</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+            <SectionParam Name="Description ">
+              <Value>If you use any of the folowing skins select them</Value>
+              <ValueType>String</ValueType>
+              <Description>Description of this operation</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups>
+          <string>Avalon Skin</string>
+          <string>Black &amp; White Skin</string>
+          <string>Blue3 Skin</string>
+          <string>Maya Skin</string>
+          <string>Streamed MP Skin</string>
+          <string>Titan Skin</string>
+        </IncludedGroups>
+        <PanelName>Tree View Selector</PanelName>
+        <WizardButtonsEnum>BackNextCancel</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="6130609c-1676-48af-b3b2-aeb482c0ec95" Name="Install Section" ConditionGroup="">
+        <Params>
+          <Items>
+            <SectionParam Name="Header Title">
+              <Value />
+              <ValueType>String</ValueType>
+              <Description>Header title</Description>
+            </SectionParam>
+            <SectionParam Name="Header description">
+              <Value />
+              <ValueType>String</ValueType>
+              <Description>Description of section, shown in under section title</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items>
+            <ActionItem Name="InstallFiles" ActionType="InstallFiles" ConditionGroup="Default">
+              <Params>
+                <Items />
+              </Params>
+              <ExecuteLocation>AfterPanelShow</ExecuteLocation>
+            </ActionItem>
+          </Items>
+        </Actions>
+        <IncludedGroups>
+          <string>Default</string>
+        </IncludedGroups>
+        <PanelName>Install Section</PanelName>
+        <WizardButtonsEnum>BackNextCancel</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="f5928c56-b893-496d-a1a6-856643c5443a" Name="Setup Complete" ConditionGroup="">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>The Extension Installer Wizard has successfully installed [Name].</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Show radio buttons">
+              <Value />
+              <ValueType>Bool</ValueType>
+              <Description>Use radiobutton in place of combobox</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Setup Complete</PanelName>
+        <WizardButtonsEnum>Finish</WizardButtonsEnum>
+      </SectionItem>
+    </Items>
+  </Sections>
+  <Dependencies>
+    <Items>
+      <DependencyItem>
+        <Type>MediaPortal</Type>
+        <Id />
+        <MinVersion>
+          <Major>1</Major>
+          <Minor>1</Minor>
+          <Build>6</Build>
+          <Revision>27644</Revision>
+        </MinVersion>
+        <MaxVersion>
+          <Major>1</Major>
+          <Minor>1</Minor>
+          <Build>6</Build>
+          <Revision>27644</Revision>
+        </MaxVersion>
+        <WarnOnly>false</WarnOnly>
+        <Message>requires MediaPortal version 1.1.6.27644 to 1.1.6.27644.</Message>
+        <Name>MediaPortal</Name>
+      </DependencyItem>
+    </Items>
+  </Dependencies>
+  <PluginDependencies>
+    <Items>
+      <PluginDependencyItem AssemblyName="FritzBox.dll">
+        <CompatibleVersion>
+          <Items>
+            <CompatibleVersionItem>
+              <MinRequiredVersion>1.1.0.0</MinRequiredVersion>
+              <DesignedForVersion>1.1.7.4786</DesignedForVersion>
+            </CompatibleVersionItem>
+          </Items>
+        </CompatibleVersion>
+        <SubSystemsUsed>
+          <Items>
+            <SubSystemItem Name="MP.Config" />
+          </Items>
+        </SubSystemsUsed>
+      </PluginDependencyItem>
+    </Items>
+  </PluginDependencies>
+  <GeneralInfo>
+    <Name>FritzBox Manager</Name>
+    <Id>8cb6bbc2-5473-4a63-a8f9-e0bec7c8c81c</Id>
+    <Author>Horned_Reaper, Steve, Chefkoch</Author>
+    <HomePage>http://www.team-mediaportal.com/extensions/other/fritzbox-manager-phone-manager-callmonitor-for-avm-fritz-box</HomePage>
+    <ForumPage>http://forum.team-mediaportal.com/mediaportal-plugins-47/fritz-box-manager-english-forum-103177/#post817050</ForumPage>
+    <UpdateUrl>http://www.team-mediaportal.com/index.php?option=com_mtree&amp;task=att_download&amp;link_id=118&amp;cf_id=52</UpdateUrl>
+    <Version>
+      <Major>1</Major>
+      <Minor>0</Minor>
+      <Build>0</Build>
+      <Revision>4786</Revision>
+    </Version>
+    <ExtensionDescription>With FRITZ!Box Manager you can access several AVM FRITZ!Box information from MediaPortal.
+
+Features:
+- notification for incoming and outgoing calls via window, sound and contact picture
+- MediaPortal Player is automatically paused and resumed on calls
+- access call lists, voice box and phone book directly in MediaPortal
+- voice box message notification in any MediaPortal screen
+- connection establishment from call list, voice box or phone book entries
+- language localization</ExtensionDescription>
+    <VersionDescription />
+    <DevelopmentStatus>Stable</DevelopmentStatus>
+    <OnlineLocation>http://www.team-mediaportal.com/index.php?option=com_mtree&amp;task=att_download&amp;link_id=118&amp;cf_id=24</OnlineLocation>
+    <ReleaseDate>2014-04-21T21:24:21.8856704+02:00</ReleaseDate>
+    <Tags>fritzbox, fritzbox manager, callmonitor</Tags>
+    <Location>..\MpeRelease\FritzBox.mpe1</Location>
+    <Params>
+      <Items>
+        <SectionParam Name="Icon">
+          <Value />
+          <ValueType>File</ValueType>
+          <Description>The icon file of the package (jpg,png,bmp)</Description>
+        </SectionParam>
+        <SectionParam Name="Online Icon">
+          <Value />
+          <ValueType>String</ValueType>
+          <Description>The icon file of the package stored online (jpg,png,bmp)</Description>
+        </SectionParam>
+        <SectionParam Name="Configuration file">
+          <Value />
+          <ValueType>Template</ValueType>
+          <Description>The file used to configure the extension.
+ If have .exe extension the will be executed
+ If have .dll extension used like MP plugin configuration</Description>
+        </SectionParam>
+        <SectionParam Name="Online Screenshots">
+          <Value />
+          <ValueType>String</ValueType>
+          <Description>Online stored screenshot urls separated by ; </Description>
+        </SectionParam>
+        <SectionParam Name="Force to uninstall on update">
+          <Value>yes</Value>
+          <ValueType>Bool</ValueType>
+          <Description>Show dialog and force to uninstall previous version when updating an extension. Should only be disabled if you are using an NSIS/MSI installer.</Description>
+        </SectionParam>
+      </Items>
+    </Params>
+  </GeneralInfo>
+  <UniqueFileList>
+    <Items>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\plugins\Windows\FritzBox.dll</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{57ebed0a-8520-4beb-8f9c-63156e08e65e}-FritzBox.dll</ZipFileName>
+        <DestinationFilename>%Plugins%\Windows\FritzBox.dll</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\language\strings_de.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{7fa47dc5-9433-4a30-a904-b329f40ed505}-strings_de.xml</ZipFileName>
+        <DestinationFilename>%Language%\FritzBox Manager\strings_de.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\language\strings_en-US.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b6566418-c386-4bee-8235-bee8a24ea8c2}-strings_en-US.xml</ZipFileName>
+        <DestinationFilename>%Language%\FritzBox Manager\strings_en-US.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\language\strings_en-GB.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{5091105c-c09a-4640-b63b-cb74e48ec1de}-strings_en-GB.xml</ZipFileName>
+        <DestinationFilename>%Language%\FritzBox Manager\strings_en-GB.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\language\strings_es.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{ab6668fa-1f77-4402-95e3-01af37e67df9}-strings_es.xml</ZipFileName>
+        <DestinationFilename>%Language%\FritzBox Manager\strings_es.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\language\strings_fr.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{bee3b1f9-bdd1-481f-9797-df1ce4ed1845}-strings_fr.xml</ZipFileName>
+        <DestinationFilename>%Language%\FritzBox Manager\strings_fr.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\language\strings_it.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{075468d2-1409-40e4-ae17-58b8de4c3412}-strings_it.xml</ZipFileName>
+        <DestinationFilename>%Language%\FritzBox Manager\strings_it.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\language\strings_nl.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{52fcc12d-53f9-4c30-89c5-7688abc62e25}-strings_nl.xml</ZipFileName>
+        <DestinationFilename>%Language%\FritzBox Manager\strings_nl.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\language\strings_ru.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{bc4fc1c1-3db6-451f-a0e7-19a24efe328a}-strings_ru.xml</ZipFileName>
+        <DestinationFilename>%Language%\FritzBox Manager\strings_ru.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\language\strings_el.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{69a173f6-b15e-46d3-89f5-f6bae0253408}-strings_el.xml</ZipFileName>
+        <DestinationFilename>%Language%\FritzBox Manager\strings_el.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\base\speexdec.exe</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{75772874-2d7a-4693-a52a-dc0c90d62df9}-speexdec.exe</ZipFileName>
+        <DestinationFilename>%Base%\speexdec.exe</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\Skin\Titan\FritzManager.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{549b8877-a269-4649-ba7e-7f1733c3954f}-FritzManager.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\FritzManager.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\Skin\Titan\Media\hover_FritzBox.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{9abe1781-b406-47dc-84de-4e75ff0c671f}-hover_FritzBox.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\hover_FritzBox.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\Skin\Titan\Media\FritzBox\Call_in.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b9853b49-c281-45ac-a6c0-a7a2df4e0517}-Call_in.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\FritzBox\Call_in.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\Skin\Titan\Media\FritzBox\CallMonitor.Missing.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{5b30a71c-b824-4532-a6cf-90b6482a0519}-CallMonitor.Missing.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\FritzBox\CallMonitor.Missing.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\Skin\Titan\Media\FritzBox\CallMonitor.Unknown.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{bef34155-5120-42d7-99bc-4b8f430c87f4}-CallMonitor.Unknown.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\FritzBox\CallMonitor.Unknown.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\Skin\Titan\Media\FritzBox\Call_out.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b4a75e87-01b2-454b-9792-e92aad9a5dad}-Call_out.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\FritzBox\Call_out.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\Skin\Titan\Media\FritzBox\Call_unanswered.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{c6aeedd6-e304-4b63-bf60-1b55a20ace28}-Call_unanswered.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\FritzBox\Call_unanswered.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Titan\Media\FritzBox\Phone_Icon_Home.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{dbd399a7-a5a3-49f8-ad27-12925a5fee28}-Phone_Icon_Home.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\FritzBox\Phone_Icon_Home.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Titan\Media\FritzBox\Phone_Icon_Mobile.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{af5034e9-5b39-4cb1-b4cb-761373c5d022}-Phone_Icon_Mobile.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\FritzBox\Phone_Icon_Mobile.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Titan\Media\FritzBox\Phone_Icon_Work.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{8e26b36d-f31b-48cb-b1fa-c0e82a6850e9}-Phone_Icon_Work.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\FritzBox\Phone_Icon_Work.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Titan\common.facade.fritz.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{0b10f68f-424a-4649-b4c5-c552862d6a70}-common.facade.fritz.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\common.facade.fritz.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Titan\common.fritz.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{3c9f92a6-9b66-44ba-84f8-fece835debd8}-common.fritz.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\common.fritz.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Titan\Media\FritzBox\DefaultInboxBig.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{6cc94ab4-e999-4759-ae57-273f2ce126d0}-DefaultInboxBig.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\DefaultInboxBig.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\Skin\Blue3\FritzManager.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{549b8877-a269-4649-ba7e-7f1733c3954f}-FritzManager.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\FritzManager.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\Skin\Blue3\Media\hover_FritzBox.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{9abe1781-b406-47dc-84de-4e75ff0c671f}-hover_FritzBox.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\hover_FritzBox.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\Skin\Blue3\Media\FritzBox\Call_in.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b9853b49-c281-45ac-a6c0-a7a2df4e0517}-Call_in.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\FritzBox\Call_in.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\Skin\Blue3\Media\FritzBox\CallMonitor.Missing.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{5b30a71c-b824-4532-a6cf-90b6482a0519}-CallMonitor.Missing.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\FritzBox\CallMonitor.Missing.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\Skin\Blue3\Media\FritzBox\CallMonitor.Unknown.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{bef34155-5120-42d7-99bc-4b8f430c87f4}-CallMonitor.Unknown.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\FritzBox\CallMonitor.Unknown.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\Skin\Blue3\Media\FritzBox\Call_out.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b4a75e87-01b2-454b-9792-e92aad9a5dad}-Call_out.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\FritzBox\Call_out.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\Skin\Blue3\Media\FritzBox\Call_unanswered.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{c6aeedd6-e304-4b63-bf60-1b55a20ace28}-Call_unanswered.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\FritzBox\Call_unanswered.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Blue3\Media\FritzBox\Phone_Icon_Home.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{dbd399a7-a5a3-49f8-ad27-12925a5fee28}-Phone_Icon_Home.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\FritzBox\Phone_Icon_Home.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Blue3\Media\FritzBox\Phone_Icon_Mobile.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{af5034e9-5b39-4cb1-b4cb-761373c5d022}-Phone_Icon_Mobile.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\FritzBox\Phone_Icon_Mobile.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Blue3\Media\FritzBox\Phone_Icon_Work.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{8e26b36d-f31b-48cb-b1fa-c0e82a6850e9}-Phone_Icon_Work.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\FritzBox\Phone_Icon_Work.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Maya\FritzManager.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{bd1d08dd-5aab-41c5-aaaa-0f86df136b3e}-FritzManager.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Maya\FritzManager.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Maya\Media\hover_FritzBox.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{cfbc1123-2404-405b-a58c-ff992bc6a85e}-hover_FritzBox.png</ZipFileName>
+        <DestinationFilename>%Skin%\Maya\Media\hover_FritzBox.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Maya\Media\FritzBox\Call_in.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{f712793c-4db3-4361-8188-50d2e79d0141}-Call_in.png</ZipFileName>
+        <DestinationFilename>%Skin%\Maya\Media\FritzBox\Call_in.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Maya\Media\FritzBox\CallMonitor.Missing.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{2664176d-d8ac-4146-b7b8-b9d0b45a99fe}-CallMonitor.Missing.png</ZipFileName>
+        <DestinationFilename>%Skin%\Maya\Media\FritzBox\CallMonitor.Missing.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Maya\Media\FritzBox\CallMonitor.Unknown.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{32126baf-2fed-4dce-82f2-9a7c19f23a6a}-CallMonitor.Unknown.png</ZipFileName>
+        <DestinationFilename>%Skin%\Maya\Media\FritzBox\CallMonitor.Unknown.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Maya\Media\FritzBox\Call_out.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{16014020-e322-4592-883a-8077f2ff669a}-Call_out.png</ZipFileName>
+        <DestinationFilename>%Skin%\Maya\Media\FritzBox\Call_out.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Maya\Media\FritzBox\Call_unanswered.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{4ad393e9-cd98-4308-a057-35bc20356c3f}-Call_unanswered.png</ZipFileName>
+        <DestinationFilename>%Skin%\Maya\Media\FritzBox\Call_unanswered.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Maya\Media\FritzBox\Phone_Icon_Home.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{060254bc-80f3-41f2-9ad1-8949605d2d96}-Phone_Icon_Home.png</ZipFileName>
+        <DestinationFilename>%Skin%\Maya\Media\FritzBox\Phone_Icon_Home.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Maya\Media\FritzBox\Phone_Icon_Mobile.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{54ffb839-fc3a-4e44-ad30-68dc37e34343}-Phone_Icon_Mobile.png</ZipFileName>
+        <DestinationFilename>%Skin%\Maya\Media\FritzBox\Phone_Icon_Mobile.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Maya\Media\FritzBox\Phone_Icon_Work.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{1f2f132b-37d1-4973-9930-313b101d69e2}-Phone_Icon_Work.png</ZipFileName>
+        <DestinationFilename>%Skin%\Maya\Media\FritzBox\Phone_Icon_Work.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Black &amp; White\FritzManager.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{06a88d2f-6632-420d-9d7c-6e9e3f71e0ac}-FritzManager.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Black &amp; White\FritzManager.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Black &amp; White\Media\hover_FritzBox.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{946655ee-90ac-4a79-be74-64d89926bc50}-hover_FritzBox.png</ZipFileName>
+        <DestinationFilename>%Skin%\Black &amp; White\Media\hover_FritzBox.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Black &amp; White\Media\FritzBox\Call_in.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{080c6b7a-12aa-48b3-b731-f0ed2f8e2607}-Call_in.png</ZipFileName>
+        <DestinationFilename>%Skin%\Black &amp; White\Media\FritzBox\Call_in.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Black &amp; White\Media\FritzBox\CallMonitor.Missing.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{11764620-804b-47ef-b365-da95d3267c25}-CallMonitor.Missing.png</ZipFileName>
+        <DestinationFilename>%Skin%\Black &amp; White\Media\FritzBox\CallMonitor.Missing.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Black &amp; White\Media\FritzBox\CallMonitor.Unknown.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{14dac500-29df-49d2-be9b-1475a066bfd3}-CallMonitor.Unknown.png</ZipFileName>
+        <DestinationFilename>%Skin%\Black &amp; White\Media\FritzBox\CallMonitor.Unknown.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Black &amp; White\Media\FritzBox\Call_out.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{21c6c2d3-abeb-4b84-aa0d-8459eec004a3}-Call_out.png</ZipFileName>
+        <DestinationFilename>%Skin%\Black &amp; White\Media\FritzBox\Call_out.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Black &amp; White\Media\FritzBox\Call_unanswered.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{263423d9-8c49-4a9a-b8cd-a32a7a9f8003}-Call_unanswered.png</ZipFileName>
+        <DestinationFilename>%Skin%\Black &amp; White\Media\FritzBox\Call_unanswered.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Black &amp; White\Media\FritzBox\Phone_Icon_Home.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{4d5349a5-5a63-4f43-8d28-ff250e7262d3}-Phone_Icon_Home.png</ZipFileName>
+        <DestinationFilename>%Skin%\Black &amp; White\Media\FritzBox\Phone_Icon_Home.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Black &amp; White\Media\FritzBox\Phone_Icon_Mobile.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{4bd6fc4f-eb76-42aa-848a-b96b98707e79}-Phone_Icon_Mobile.png</ZipFileName>
+        <DestinationFilename>%Skin%\Black &amp; White\Media\FritzBox\Phone_Icon_Mobile.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Black &amp; White\Media\FritzBox\Phone_Icon_Work.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{8b579874-f5c7-4c05-a59d-ce9da234d8bf}-Phone_Icon_Work.png</ZipFileName>
+        <DestinationFilename>%Skin%\Black &amp; White\Media\FritzBox\Phone_Icon_Work.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Default\FritzManager.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{7a198de2-7b65-4188-9b07-c6f5de1c9382}-FritzManager.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Default\FritzManager.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Default\Media\hover_FritzBox.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{f46cf7dc-30cf-4bc9-a931-177edf880f81}-hover_FritzBox.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\hover_FritzBox.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Default\Media\FritzBox\Call_in.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{0c1d094d-2d97-4f5f-9add-ee6a9304c6af}-Call_in.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\FritzBox\Call_in.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Default\Media\FritzBox\CallMonitor.Missing.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{d805a43a-0724-4988-b1be-36ee2659faeb}-CallMonitor.Missing.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\FritzBox\CallMonitor.Missing.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Default\Media\FritzBox\CallMonitor.Unknown.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{ebca0dcb-1b77-4092-adf6-6347c91d54a3}-CallMonitor.Unknown.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\FritzBox\CallMonitor.Unknown.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Default\Media\FritzBox\Call_out.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{bed7bea4-1a1e-4c0d-a93c-148a7afdac28}-Call_out.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\FritzBox\Call_out.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Default\Media\FritzBox\Call_unanswered.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{919d41a8-3e27-493b-b38f-8c48f48de4d1}-Call_unanswered.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\FritzBox\Call_unanswered.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Default\Media\FritzBox\Phone_Icon_Home.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{bedbcbc3-87c5-424e-b26a-8214c0ccf7f3}-Phone_Icon_Home.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\FritzBox\Phone_Icon_Home.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Default\Media\FritzBox\Phone_Icon_Mobile.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{c502f313-820e-47f9-b1d4-4dfd58c4d982}-Phone_Icon_Mobile.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\FritzBox\Phone_Icon_Mobile.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Default\Media\FritzBox\Phone_Icon_Work.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b2abe65f-6530-4380-ad63-3bad453ef7bb}-Phone_Icon_Work.png</ZipFileName>
+        <DestinationFilename>%Skin%\Default\Media\FritzBox\Phone_Icon_Work.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\DefaultWide\FritzManager.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b155a5f9-ccaa-4741-8c97-71507e8b0b61}-FritzManager.xml</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\FritzManager.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\DefaultWide\Media\hover_FritzBox.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{65596aa2-3696-43a6-a043-78d933a42601}-hover_FritzBox.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\hover_FritzBox.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\DefaultWide\Media\FritzBox\Call_in.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{fdbac602-9d35-4751-a164-78fbc8965069}-Call_in.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\FritzBox\Call_in.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\DefaultWide\Media\FritzBox\CallMonitor.Missing.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{725c8fa2-9881-4509-bc7c-783a2546735e}-CallMonitor.Missing.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\FritzBox\CallMonitor.Missing.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\DefaultWide\Media\FritzBox\CallMonitor.Unknown.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{403dc647-678e-40d2-8da7-d21427349b3d}-CallMonitor.Unknown.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\FritzBox\CallMonitor.Unknown.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\DefaultWide\Media\FritzBox\Call_out.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{eac02ba7-ae14-45a4-8351-1e618200f581}-Call_out.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\FritzBox\Call_out.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\DefaultWide\Media\FritzBox\Call_unanswered.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{097989bf-8d9d-4779-8677-6dea879c8cff}-Call_unanswered.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\FritzBox\Call_unanswered.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\DefaultWide\Media\FritzBox\Phone_Icon_Home.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{7292fde3-bb23-413d-9a98-79b319332eab}-Phone_Icon_Home.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\FritzBox\Phone_Icon_Home.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\DefaultWide\Media\FritzBox\Phone_Icon_Mobile.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{60c4e6e9-ca33-4ce1-ba8a-e1fb4b6f0737}-Phone_Icon_Mobile.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\FritzBox\Phone_Icon_Mobile.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\DefaultWide\Media\FritzBox\Phone_Icon_Work.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{2011ea30-6207-4c4f-8dc0-1d9a4114a04b}-Phone_Icon_Work.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\FritzBox\Phone_Icon_Work.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Streamed MP\Media\FritzBox\Phone_Icon_Home.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{8ab0c9b4-7ff0-40a2-8bfd-df087808365d}-Phone_Icon_Home.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\FritzBox\Phone_Icon_Home.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Streamed MP\Media\FritzBox\Phone_Icon_Mobile.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{9b80b980-8b07-4c56-a7c8-01224cde8ca9}-Phone_Icon_Mobile.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\FritzBox\Phone_Icon_Mobile.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Streamed MP\Media\FritzBox\Phone_Icon_Work.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{ca228657-f8bf-468f-8437-ee3d484bd8e0}-Phone_Icon_Work.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\FritzBox\Phone_Icon_Work.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Streamed MP\Media\FritzBox\Call_in.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{80cbcea7-d918-4e23-8eaf-9f48b329dda6}-Call_in.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\FritzBox\Call_in.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Streamed MP\Media\FritzBox\Call_out.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{f18c2d3c-d1d5-4a21-b753-e595f145e950}-Call_out.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\FritzBox\Call_out.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Streamed MP\Media\FritzBox\Call_unanswered.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{fd17ead8-4255-41ba-aec3-a4a8f77e66f8}-Call_unanswered.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\FritzBox\Call_unanswered.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Avalon\FritzManager.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{404d8fdb-c896-44ca-9ac0-24fb1f983bea}-FritzManager.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Avalon\FritzManager.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Avalon\Media\hover_fritzbox.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{5608e907-1913-4aab-95f8-37f03a07f688}-hover_fritzbox.png</ZipFileName>
+        <DestinationFilename>%Skin%\Avalon\Media\hover_fritzbox.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Avalon\Media\FritzBox\CallMonitor.Missing.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{ce2aa5d9-8992-4d0b-aa6f-4b276626aa25}-CallMonitor.Missing.png</ZipFileName>
+        <DestinationFilename>%Skin%\Avalon\Media\FritzBox\CallMonitor.Missing.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Avalon\Media\FritzBox\CallMonitor.Unknown.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{d8a2f5dd-aad5-490e-a52a-303603d6cefb}-CallMonitor.Unknown.png</ZipFileName>
+        <DestinationFilename>%Skin%\Avalon\Media\FritzBox\CallMonitor.Unknown.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Avalon\Media\FritzBox\Call_out.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{53f6fb9c-b97b-4e65-82e0-e9d7e53cad40}-Call_out.png</ZipFileName>
+        <DestinationFilename>%Skin%\Avalon\Media\FritzBox\Call_out.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Avalon\Media\FritzBox\Phone_Icon_Home.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{0b9bd34e-c724-4904-a458-0e13d58e8542}-Phone_Icon_Home.png</ZipFileName>
+        <DestinationFilename>%Skin%\Avalon\Media\FritzBox\Phone_Icon_Home.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Avalon\Media\FritzBox\Phone_Icon_Mobile.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{881911ca-f20d-4ea7-a91a-02657a48905d}-Phone_Icon_Mobile.png</ZipFileName>
+        <DestinationFilename>%Skin%\Avalon\Media\FritzBox\Phone_Icon_Mobile.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Avalon\Media\FritzBox\Phone_Icon_Work.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{ef02bf45-aaf2-4b1c-b6f8-480a7d6764d5}-Phone_Icon_Work.png</ZipFileName>
+        <DestinationFilename>%Skin%\Avalon\Media\FritzBox\Phone_Icon_Work.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_release\skin\Avalon\Media\FritzBox\Call_unanswered.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{c6205570-8488-48cf-86dc-e2933c9dde23}-Call_unanswered.png</ZipFileName>
+        <DestinationFilename>%Skin%\Avalon\Media\FritzBox\Call_unanswered.png</DestinationFilename>
+      </FileItem>
+    </Items>
+  </UniqueFileList>
+  <ProjectSettings>
+    <FolderGroups />
+    <ProjectFilename>FritzBox.xmp2</ProjectFilename>
+    <UpdatePath1>update.xml</UpdatePath1>
+    <UpdatePath2 />
+    <UpdatePath3 />
+  </ProjectSettings>
+  <IsSkin>false</IsSkin>
+</PackageClass>

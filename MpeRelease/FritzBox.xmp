@@ -1,0 +1,56 @@
+﻿<MPinstaler>
+	<ver>1.00.000</ver>
+	<FileList>
+		<File>
+			<FileName>_noImage.png</FileName>
+			<Type>Thumbs</Type>
+			<SubType>YAC</SubType>
+			<Source>FritzBox\gfx\Thumbs\YAC\_noImage.png</Source>
+			<Id>04010</Id>
+			<Option />
+			<Guid>0ff544ed-d1b6-4e7c-927d-f691f0779297</Guid>
+		</File>
+		<File>
+			<FileName>_unknown.png</FileName>
+			<Type>Thumbs</Type>
+			<SubType>YAC</SubType>
+			<Source>FritzBox\gfx\Thumbs\YAC\_unknown.png</Source>
+			<Id>04010</Id>
+			<Option />
+			<Guid>bc481810-f1bd-4b5c-8f5b-0b11ec7318a7</Guid>
+		</File>
+		<File>
+			<FileName>FritzBox.dll</FileName>
+			<Type>Plugin</Type>
+			<SubType>Process</SubType>
+			<Source>FritzBox\bin\Release\FritzBox.dll</Source>
+			<Id>01020</Id>
+			<Option />
+			<Guid>eae29586-d006-4b08-81f1-40ab6efba447</Guid>
+		</File>
+	</FileList>
+	<StringList />
+	<Actions />
+	<SetupGroups />
+	<SetupGroupMappings />
+	<Option>
+		<BuildFileName>G:\MediaPortal\mp-plugins\trunk\plugins\FritzBox\FritzBox.mpe1</BuildFileName>
+		<ProiectFileName>G:\MediaPortal\mp-plugins\trunk\plugins\FritzBox\FritzBox2.xmp</ProiectFileName>
+		<ProiectName>FRITZ!Box CallMonitor</ProiectName>
+		<Author>chefkoch @ Team MediaPortal</Author>
+		<UpdateURL>http://www.team-mediaportal.com/files/Download/MediaPortalInstaller(MPI)/Input/FRITZ!BoxCallMonitor/</UpdateURL>
+		<Version>0.3.3.1</Version>
+		<Description>The FRITZ!Box plugin is a process plugin, which is able to notify you within MediaPortal on an incomming call on your FRITZ!Box.
+
+All strings are multi language.
+
+You will be informed with a small notify. It is possible to stop media playback automatically or to resume if you close the notify. You can specify your MSNs now, for which the notify should be shown. That avoids showing the notify when you get a fax.
+
+In the plugin is a small phonebook integrated, so you can define your own name/text for a specifc caller. You can blacklist each entry, then no notify will be shown if he calls you. If someone calls you who is not already in the phonebook, it is possible to add it automatically.
+
+The plugin supports pictures for each caller. You can place a picture in "ThumbsYAC"-directory which is in jpg, png or bmp format. The filename have to be the specified name NOT the callerid. </Description>
+		<Group>Input</Group>
+		<Release>Stable </Release>
+		<Script />
+	</Option>
+</MPinstaler>

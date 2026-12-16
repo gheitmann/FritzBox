@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="FritzBox">
+</Property><Property Name="Solution File" Value="D:\FritzBox\FritzBox.sln">
+</Property><Property Name="Date" Value="Freitag, 18. November 2011">
+</Property><Property Name="Time" Value="12:11">
+</Property></Properties><Event ErrorLevel="1" Project="FritzBox" Source="FritzBox\FritzBox.csproj" Description="Your project is targeting .NET Framework 2.0 or 3.0. If your project uses assemblies requiring a newer .NET Framework, your project will fail to build. You can change the .NET Framework version by clicking Properties on the project menu and then selecting a new version in the '.NET Framework' dropdown box. (In Visual Basic, this is located on the Compile tab by clicking the 'Advanced Compiler Options...' button.)">
+</Event><Event ErrorLevel="0" Project="FritzBox" Source="FritzBox\FritzBox.csproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="FritzBox" Source="FritzBox\FritzBox.csproj" Description="Converted">
+</Event><Event ErrorLevel="1" Project="FritzBoxConfigTester" Source="Tools\FritzBoxConfigTester\FritzBoxConfigTester.csproj" Description="Your project is targeting .NET Framework 2.0 or 3.0. If your project uses assemblies requiring a newer .NET Framework, your project will fail to build. You can change the .NET Framework version by clicking Properties on the project menu and then selecting a new version in the '.NET Framework' dropdown box. (In Visual Basic, this is located on the Compile tab by clicking the 'Advanced Compiler Options...' button.)">
+</Event><Event ErrorLevel="0" Project="FritzBoxConfigTester" Source="Tools\FritzBoxConfigTester\FritzBoxConfigTester.csproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="FritzBoxConfigTester" Source="Tools\FritzBoxConfigTester\FritzBoxConfigTester.csproj" Description="Converted">
+</Event><Event ErrorLevel="1" Project="FritzBoxDebugger" Source="Tools\FritzBoxDebugger\FritzBoxDebugger.csproj" Description="Your project is targeting .NET Framework 2.0 or 3.0. If your project uses assemblies requiring a newer .NET Framework, your project will fail to build. You can change the .NET Framework version by clicking Properties on the project menu and then selecting a new version in the '.NET Framework' dropdown box. (In Visual Basic, this is located on the Compile tab by clicking the 'Advanced Compiler Options...' button.)">
+</Event><Event ErrorLevel="0" Project="FritzBoxDebugger" Source="Tools\FritzBoxDebugger\FritzBoxDebugger.csproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="FritzBoxDebugger" Source="Tools\FritzBoxDebugger\FritzBoxDebugger.csproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="" Source="FritzBox.sln" Description="Solution converted successfully">
+</Event><Event ErrorLevel="3" Project="" Source="FritzBox.sln" Description="Converted">
+</Event><Event ErrorLevel="0" Project="FritzBox" Source="FritzBox\FritzBox.csproj" Description="Scan complete: Upgrade not required for project files.">
+</Event><Event ErrorLevel="0" Project="FritzBoxConfigTester" Source="Tools\FritzBoxConfigTester\FritzBoxConfigTester.csproj" Description="Scan complete: Upgrade not required for project files.">
+</Event><Event ErrorLevel="0" Project="FritzBoxDebugger" Source="Tools\FritzBoxDebugger\FritzBoxDebugger.csproj" Description="Scan complete: Upgrade not required for project files.">
+</Event></UpgradeLog>

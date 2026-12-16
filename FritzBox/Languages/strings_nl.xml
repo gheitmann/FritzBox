@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Language name="Dutch" characters="255">
+  <Section name="unmapped">
+    <String id="1">Inkomende oproep</String>
+    <String id="2">Uitgaand gesprek</String>
+    <String id="3">Onbekende</String>
+    <String id="4">Beller</String>
+    <String id="5">Noemen</String>
+    <String id="6">Contact</String>
+    <String id="7">Nieuws</String>
+    <String id="8">Bericht af te spelen</String>
+    <String id="9">Bericht behoort Mark</String>
+    <String id="10">Nieuws verwijderen</String>
+    <String id="11">Zicht: Lijst</String>
+    <String id="12">Zicht: Kleine pictogrammen</String>
+    <String id="13">Zicht: Grote pictogrammen</String>
+    <String id="14">Alle</String>
+    <String id="15">Gedetailleerd</String>
+    <String id="16">Op basis van</String>
+    <String id="17">Onbeantwoorde</String>
+    <String id="18">Bellijst</String>
+    <String id="19">nieuwe</String>
+    <String id="20">Telefoonboek</String>
+    <String id="23">Fout</String>
+    <String id="24">FRITZ!Box wachtwoord en strottenhoofd het pad ontbreken in instellingen!</String>
+    <String id="25">Update</String>
+    <String id="26">bij</String>
+    <String id="27">bericht</String>
+    <String id="28">Telefoon</String>
+    <String id="29">Private</String>
+    <String id="30">Mobile</String>
+    <String id="31">Zaken</String>
+  </Section>
+</Language>

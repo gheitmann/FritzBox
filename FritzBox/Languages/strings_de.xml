@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Language name="German" characters="255">
+  <Section name="unmapped">
+    <String id="1">Eingehender Anruf</String>
+    <String id="2">Ausgehender Anruf</String>
+    <String id="3">Unbekannt</String>
+    <String id="4">Anrufer</String>
+    <String id="5">Anrufen</String>
+    <String id="6">Kontakt</String>
+    <String id="7">Nachrichten</String>
+    <String id="8">Nachricht abspielen</String>
+    <String id="9">Nachricht als gehört markieren</String>
+    <String id="10">Nachricht löschen</String>
+    <String id="11">Ansicht: Liste</String>
+    <String id="12">Ansicht: Kleine Symbole</String>
+    <String id="13">Ansicht: Große Symbole</String>
+    <String id="14">Alle</String>
+    <String id="15">Eingehend</String>
+    <String id="16">Ausgehend</String>
+    <String id="17">Unbeantwortet</String>
+    <String id="18">Anrufliste</String>
+    <String id="19">neue</String>
+    <String id="20">Telefonbuch</String>
+    <String id="23">Fehler</String>
+    <String id="24">Bitte FRITZ!Box-Passwort und Anrufbeantworter-Pfad unter Configuration eintragen!</String>
+    <String id="25">Aktualisieren</String>
+    <String id="26">an</String>
+    <String id="27">Nachricht</String>
+    <String id="28">Telefon</String>
+    <String id="29">Privat</String>
+    <String id="30">Mobil</String>
+    <String id="31">Geschäftlich</String>
+    <String id="32">oder</String>
+  </Section>
+</Language>

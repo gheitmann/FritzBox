@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Language name="Italian" characters="255">
+  <Section name="unmapped">
+    <String id="1">Chiamata in arrivo</String>
+    <String id="2">Chiamata in uscita</String>
+    <String id="3">Sconosciuto</String>
+    <String id="4">Chiamante</String>
+    <String id="5">Chiamata</String>
+    <String id="6">Contatto</String>
+    <String id="7">News</String>
+    <String id="8">Messaggio giocare</String>
+    <String id="9">Segna il messaggio appartiene</String>
+    <String id="10">Notizie cancellare</String>
+    <String id="11">Vista: Lista</String>
+    <String id="12">Vista: Icone piccole</String>
+    <String id="13">Vista: Icone grandi</String>
+    <String id="14">Tutti</String>
+    <String id="15">Dettagliato</String>
+    <String id="16">Basato</String>
+    <String id="17">Senza risposta</String>
+    <String id="18">Lista chiamate</String>
+    <String id="19">nuovi</String>
+    <String id="20">Elenco telefonico</String>
+    <String id="23">Errore</String>
+    <String id="24">FRITZ!Box password della casella e casella percorso vocale mancano nelle impostazioni!</String>
+    <String id="25">Aggiornamento</String>
+    <String id="26">a</String>
+    <String id="27">Messaggio</String>
+    <String id="28">Telefono</String>
+    <String id="29">Privato</String>
+    <String id="30">Mobile</String>
+    <String id="31">Affari</String>
+  </Section>
+</Language>

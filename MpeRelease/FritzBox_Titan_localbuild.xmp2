@@ -1,0 +1,595 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackageClass xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Version>2.0</Version>
+  <Groups>
+    <Items>
+      <GroupItem Name="Default">
+        <ParentGroup />
+        <DisplayName>Default</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>FritzBox plugin, language and Titan skin files</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\_build\FritzBox.dll</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{92ba0c3a-6df5-4dad-8906-9158efce1dd3}-FritzBox.dll</ZipFileName>
+              <DestinationFilename>%Plugins%\Windows\FritzBox.dll</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\FritzBox\Languages\strings_de.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{22618a95-68b5-4ac0-a1fa-a45e298e66d5}-strings_de.xml</ZipFileName>
+              <DestinationFilename>%Language%\FritzBox\strings_de.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\FritzBox\Languages\strings_el.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{667d752c-a867-4dfe-8995-831ca0e38bdf}-strings_el.xml</ZipFileName>
+              <DestinationFilename>%Language%\FritzBox\strings_el.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\FritzBox\Languages\strings_en-GB.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{dfce78e7-7648-467a-8cce-cc3fedef57ed}-strings_en-GB.xml</ZipFileName>
+              <DestinationFilename>%Language%\FritzBox\strings_en-GB.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\FritzBox\Languages\strings_en-US.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{21ea1f24-25dc-4b94-be61-86a9ee14b60b}-strings_en-US.xml</ZipFileName>
+              <DestinationFilename>%Language%\FritzBox\strings_en-US.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\FritzBox\Languages\strings_en.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{09c18588-6898-4d86-8b0b-d91521088516}-strings_en.xml</ZipFileName>
+              <DestinationFilename>%Language%\FritzBox\strings_en.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\FritzBox\Languages\strings_es.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{828169be-084a-452c-af4f-5f8651c62dd3}-strings_es.xml</ZipFileName>
+              <DestinationFilename>%Language%\FritzBox\strings_es.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\FritzBox\Languages\strings_fr.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a0cc15af-e340-4327-9166-6aabca9cf27b}-strings_fr.xml</ZipFileName>
+              <DestinationFilename>%Language%\FritzBox\strings_fr.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\FritzBox\Languages\strings_it.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{21aa72c7-754a-4450-9a53-549ffd072454}-strings_it.xml</ZipFileName>
+              <DestinationFilename>%Language%\FritzBox\strings_it.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\FritzBox\Languages\strings_nl.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a66c1ca1-9a9a-4b25-b77e-f9eed106a31b}-strings_nl.xml</ZipFileName>
+              <DestinationFilename>%Language%\FritzBox\strings_nl.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\FritzBox\Languages\strings_ru.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2addab4b-091a-4c57-85b4-1d0731117683}-strings_ru.xml</ZipFileName>
+              <DestinationFilename>%Language%\FritzBox\strings_ru.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\FritzBox\Skin\Titan\FritzManager.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f106f2b9-03e4-4999-84c0-3f81edb97fd4}-FritzManager.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\FritzManager.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\FritzBox\Skin\Titan\common.facade.fritz.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{17b102a7-fe77-4b51-b021-fe5f74cbb389}-common.facade.fritz.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\common.facade.fritz.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\FritzBox\Skin\Titan\common.fritz.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0b998991-13ad-4cb5-906c-b448a00dfacc}-common.fritz.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\common.fritz.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\FritzBox\Skin\Titan\Media\hover_fritzbox.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2a28676d-4353-4d1a-af8a-1e4abc9cc0f1}-hover_fritzbox.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\hover_fritzbox.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\FritzBox\Skin\Titan\Media\FritzBox\CallMonitor.Missing.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{469845e8-e0c5-4e83-92ec-5fa6aaca591d}-CallMonitor.Missing.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\FritzBox\CallMonitor.Missing.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\FritzBox\Skin\Titan\Media\FritzBox\CallMonitor.Unknown.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c12bb97c-43eb-44bd-a11c-1e7e422ab12d}-CallMonitor.Unknown.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\FritzBox\CallMonitor.Unknown.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\FritzBox\Skin\Titan\Media\FritzBox\Call_in.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3705c073-54a5-4a00-8302-06f72821fca7}-Call_in.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\FritzBox\Call_in.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\FritzBox\Skin\Titan\Media\FritzBox\Call_out.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a1471be1-a57a-4269-a8b5-3617fc10afa2}-Call_out.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\FritzBox\Call_out.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\FritzBox\Skin\Titan\Media\FritzBox\Call_unanswered.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4b8dbd2d-4671-47ea-84ee-f0c89cc0cdd8}-Call_unanswered.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\FritzBox\Call_unanswered.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\FritzBox\Skin\Titan\Media\FritzBox\Phone_Icon_Home.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{cdc84634-2ee8-4b12-b472-d5e47816d388}-Phone_Icon_Home.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\FritzBox\Phone_Icon_Home.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\FritzBox\Skin\Titan\Media\FritzBox\Phone_Icon_Mobile.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e5b000be-4af6-4005-b5a9-453e8b0378a7}-Phone_Icon_Mobile.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\FritzBox\Phone_Icon_Mobile.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\FritzBox\Skin\Titan\Media\FritzBox\Phone_Icon_Work.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{10ffea99-692f-4091-b870-264fd179ff4a}-Phone_Icon_Work.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\FritzBox\Phone_Icon_Work.png</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+    </Items>
+  </Groups>
+  <Sections>
+    <Items>
+      <SectionItem Guid="950f0bd4-b21d-4cfb-b5ee-8d12d0129679" Name="Welcome Screen" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>Welcome to the Extension Installer for [Name]</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Description">
+              <Value>This will install [Name] version [Version] on your computer.
+It is recommended that you close all other applications before continuing.
+Click Next to continue or Cancel to exit Setup.
+
+Best Regards
+ajs</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Welcome Screen</PanelName>
+        <WizardButtonsEnum>NextCancel</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="ea79a142-a7c9-4530-b7a8-d3eac63eef42" Name="Install Section" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header Title">
+              <Value>Installing the [Name] extension...</Value>
+              <ValueType>String</ValueType>
+              <Description>Header title</Description>
+            </SectionParam>
+            <SectionParam Name="Header description">
+              <Value />
+              <ValueType>String</ValueType>
+              <Description>Description of section, shown in under section title</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items>
+            <ActionItem Name="InstallFiles" ActionType="InstallFiles" ConditionGroup="" Condition="None">
+              <Params>
+                <Items />
+              </Params>
+              <ExecuteLocation>AfterPanelShow</ExecuteLocation>
+            </ActionItem>
+          </Items>
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Install Section</PanelName>
+        <WizardButtonsEnum>Next</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="e4d0d8f2-ad3d-4036-a846-cb0122f99fd8" Name="Setup Complete" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>The Extension Installer Wizard has successfully installed [Name].</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Show radio buttons">
+              <Value />
+              <ValueType>Bool</ValueType>
+              <Description>Use radiobutton in place of combobox</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Setup Complete</PanelName>
+        <WizardButtonsEnum>Finish</WizardButtonsEnum>
+      </SectionItem>
+    </Items>
+  </Sections>
+  <Dependencies>
+    <Items>
+      <DependencyItem>
+        <Type>MediaPortal</Type>
+        <Id />
+        <MinVersion>
+          <Major>*</Major>
+          <Minor>*</Minor>
+          <Build>*</Build>
+          <Revision>*</Revision>
+        </MinVersion>
+        <MaxVersion>
+          <Major>*</Major>
+          <Minor>*</Minor>
+          <Build>*</Build>
+          <Revision>*</Revision>
+        </MaxVersion>
+        <WarnOnly>false</WarnOnly>
+        <Message />
+        <Name>MediaPortal</Name>
+        <Condition>None</Condition>
+      </DependencyItem>
+      <DependencyItem>
+        <Type>Skin</Type>
+        <Id />
+        <MinVersion>
+          <Major>1</Major>
+          <Minor>4</Minor>
+          <Build>0</Build>
+          <Revision>0</Revision>
+        </MinVersion>
+        <MaxVersion>
+          <Major>1</Major>
+          <Minor>4</Minor>
+          <Build>0</Build>
+          <Revision>0</Revision>
+        </MaxVersion>
+        <WarnOnly>true</WarnOnly>
+        <Message>Requires Skin version 1.4.0.0 to 1.4.0.0.</Message>
+        <Name>Skin</Name>
+        <Condition>None</Condition>
+      </DependencyItem>
+      <DependencyItem>
+        <Type>Installer</Type>
+        <Id />
+        <MinVersion>
+          <Major>1</Major>
+          <Minor>9</Minor>
+          <Build>0</Build>
+          <Revision>0</Revision>
+        </MinVersion>
+        <MaxVersion>
+          <Major>1</Major>
+          <Minor>99</Minor>
+          <Build>999</Build>
+          <Revision>999</Revision>
+        </MaxVersion>
+        <WarnOnly>true</WarnOnly>
+        <Message>Requires Installer version 1.9.0.0 to 1.99.999.999</Message>
+        <Name>Installer</Name>
+        <Condition>None</Condition>
+      </DependencyItem>
+    </Items>
+  </Dependencies>
+  <PluginDependencies>
+    <Items>
+      <PluginDependencyItem AssemblyName="FritzBox.dll">
+        <CompatibleVersion>
+          <Items>
+            <CompatibleVersionItem>
+              <MinRequiredVersion>1.39.0.0</MinRequiredVersion>
+              <DesignedForVersion>1.39.0.0</DesignedForVersion>
+            </CompatibleVersionItem>
+          </Items>
+        </CompatibleVersion>
+        <SubSystemsUsed>
+          <Items>
+            <SubSystemItem Name="MP.Config" />
+          </Items>
+        </SubSystemsUsed>
+      </PluginDependencyItem>
+    </Items>
+  </PluginDependencies>
+  <GeneralInfo>
+    <Name>FritzBox</Name>
+    <Id>20bc9570-e996-4c63-853b-592c5c5432d3</Id>
+    <Author>MediaPortal community</Author>
+    <HomePage />
+    <ForumPage />
+    <UpdateUrl />
+    <Version>
+      <Major>1</Major>
+      <Minor>0</Minor>
+      <Build>0</Build>
+      <Revision>0</Revision>
+    </Version>
+    <ExtensionDescription>FRITZ!Box Manager plugin for MediaPortal.</ExtensionDescription>
+    <VersionDescription>MediaPortal 1.39 port (AnyCPU, Titan skin).</VersionDescription>
+    <DevelopmentStatus>Stable</DevelopmentStatus>
+    <OnlineLocation />
+    <ReleaseDate>2026-12-16T03:31:20.9847094+01:00</ReleaseDate>
+    <Tags>fritzbox, telephony</Tags>
+    <PlatformCompatibility>AnyCPU</PlatformCompatibility>
+    <Location>C:\OpenCode\SPlugins\src\FritzBox\MpeRelease\FritzBox.mpe1</Location>
+    <Params>
+      <Items>
+        <SectionParam Name="Icon">
+          <Value />
+          <ValueType>File</ValueType>
+          <Description>The icon file of the package (jpg,png,bmp)</Description>
+        </SectionParam>
+        <SectionParam Name="Online Icon">
+          <Value />
+          <ValueType>String</ValueType>
+          <Description>The icon file of the package stored online (jpg,png,bmp)</Description>
+        </SectionParam>
+        <SectionParam Name="Configuration file">
+          <Value />
+          <ValueType>Template</ValueType>
+          <Description>The file used to configure the extension.
+ If have .exe extension the will be executed
+ If have .dll extension used like MP plugin configuration</Description>
+        </SectionParam>
+        <SectionParam Name="Online Screenshots">
+          <Value />
+          <ValueType>String</ValueType>
+          <Description>Online stored screenshot urls separated by ; </Description>
+        </SectionParam>
+        <SectionParam Name="Force to uninstall on update">
+          <Value>NO</Value>
+          <ValueType>Bool</ValueType>
+          <Description>Show dialog and force to uninstall previous version when updating an extension. Should only be disabled if you are using an NSIS/MSI installer.</Description>
+        </SectionParam>
+      </Items>
+    </Params>
+  </GeneralInfo>
+  <UniqueFileList>
+    <Items>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\_build\FritzBox.dll</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{92ba0c3a-6df5-4dad-8906-9158efce1dd3}-FritzBox.dll</ZipFileName>
+        <DestinationFilename>%Plugins%\Windows\FritzBox.dll</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\FritzBox\Languages\strings_de.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{22618a95-68b5-4ac0-a1fa-a45e298e66d5}-strings_de.xml</ZipFileName>
+        <DestinationFilename>%Language%\FritzBox\strings_de.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\FritzBox\Languages\strings_el.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{667d752c-a867-4dfe-8995-831ca0e38bdf}-strings_el.xml</ZipFileName>
+        <DestinationFilename>%Language%\FritzBox\strings_el.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\FritzBox\Languages\strings_en-GB.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{dfce78e7-7648-467a-8cce-cc3fedef57ed}-strings_en-GB.xml</ZipFileName>
+        <DestinationFilename>%Language%\FritzBox\strings_en-GB.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\FritzBox\Languages\strings_en-US.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{21ea1f24-25dc-4b94-be61-86a9ee14b60b}-strings_en-US.xml</ZipFileName>
+        <DestinationFilename>%Language%\FritzBox\strings_en-US.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\FritzBox\Languages\strings_en.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{09c18588-6898-4d86-8b0b-d91521088516}-strings_en.xml</ZipFileName>
+        <DestinationFilename>%Language%\FritzBox\strings_en.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\FritzBox\Languages\strings_es.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{828169be-084a-452c-af4f-5f8651c62dd3}-strings_es.xml</ZipFileName>
+        <DestinationFilename>%Language%\FritzBox\strings_es.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\FritzBox\Languages\strings_fr.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{a0cc15af-e340-4327-9166-6aabca9cf27b}-strings_fr.xml</ZipFileName>
+        <DestinationFilename>%Language%\FritzBox\strings_fr.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\FritzBox\Languages\strings_it.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{21aa72c7-754a-4450-9a53-549ffd072454}-strings_it.xml</ZipFileName>
+        <DestinationFilename>%Language%\FritzBox\strings_it.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\FritzBox\Languages\strings_nl.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{a66c1ca1-9a9a-4b25-b77e-f9eed106a31b}-strings_nl.xml</ZipFileName>
+        <DestinationFilename>%Language%\FritzBox\strings_nl.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\FritzBox\Languages\strings_ru.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{2addab4b-091a-4c57-85b4-1d0731117683}-strings_ru.xml</ZipFileName>
+        <DestinationFilename>%Language%\FritzBox\strings_ru.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\FritzBox\Skin\Titan\FritzManager.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{f106f2b9-03e4-4999-84c0-3f81edb97fd4}-FritzManager.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\FritzManager.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\FritzBox\Skin\Titan\common.facade.fritz.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{17b102a7-fe77-4b51-b021-fe5f74cbb389}-common.facade.fritz.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\common.facade.fritz.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\FritzBox\Skin\Titan\common.fritz.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{0b998991-13ad-4cb5-906c-b448a00dfacc}-common.fritz.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\common.fritz.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\FritzBox\Skin\Titan\Media\hover_fritzbox.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{2a28676d-4353-4d1a-af8a-1e4abc9cc0f1}-hover_fritzbox.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\hover_fritzbox.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\FritzBox\Skin\Titan\Media\FritzBox\CallMonitor.Missing.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{469845e8-e0c5-4e83-92ec-5fa6aaca591d}-CallMonitor.Missing.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\FritzBox\CallMonitor.Missing.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\FritzBox\Skin\Titan\Media\FritzBox\CallMonitor.Unknown.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{c12bb97c-43eb-44bd-a11c-1e7e422ab12d}-CallMonitor.Unknown.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\FritzBox\CallMonitor.Unknown.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\FritzBox\Skin\Titan\Media\FritzBox\Call_in.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{3705c073-54a5-4a00-8302-06f72821fca7}-Call_in.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\FritzBox\Call_in.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\FritzBox\Skin\Titan\Media\FritzBox\Call_out.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{a1471be1-a57a-4269-a8b5-3617fc10afa2}-Call_out.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\FritzBox\Call_out.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\FritzBox\Skin\Titan\Media\FritzBox\Call_unanswered.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{4b8dbd2d-4671-47ea-84ee-f0c89cc0cdd8}-Call_unanswered.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\FritzBox\Call_unanswered.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\FritzBox\Skin\Titan\Media\FritzBox\Phone_Icon_Home.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{cdc84634-2ee8-4b12-b472-d5e47816d388}-Phone_Icon_Home.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\FritzBox\Phone_Icon_Home.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\FritzBox\Skin\Titan\Media\FritzBox\Phone_Icon_Mobile.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{e5b000be-4af6-4005-b5a9-453e8b0378a7}-Phone_Icon_Mobile.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\FritzBox\Phone_Icon_Mobile.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\FritzBox\Skin\Titan\Media\FritzBox\Phone_Icon_Work.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{10ffea99-692f-4091-b870-264fd179ff4a}-Phone_Icon_Work.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\FritzBox\Phone_Icon_Work.png</DestinationFilename>
+      </FileItem>
+    </Items>
+  </UniqueFileList>
+  <ProjectSettings>
+    <FolderGroups />
+    <ProjectFilename>FritzBox_Titan_localbuild.xmp2</ProjectFilename>
+    <UpdatePath1>SpectrumAnalyzer.xml</UpdatePath1>
+    <UpdatePath2 />
+    <UpdatePath3 />
+  </ProjectSettings>
+  <IsSkin>false</IsSkin>
+</PackageClass>
