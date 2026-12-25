@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Language name="Russian" characters="1105">
+  <Section name="unmapped">
+    <String id="1">Входящий вызов</String>
+    <String id="2">Исходящий вызов</String>
+    <String id="3">неизвестный</String>
+    <String id="4">Абонент</String>
+    <String id="5">Позвонить</String>
+    <String id="6">Контакт</String>
+    <String id="7">Сообщения</String>
+    <String id="8">Воспроизвести сообщение</String>
+    <String id="9">Отметить сообщение прослушанным</String>
+    <String id="10">Удалить сообщение</String>
+    <String id="11">Вид: список</String>
+    <String id="12">Вид: маленькие значки</String>
+    <String id="13">Вид: крупные значки</String>
+    <String id="14">все</String>
+    <String id="15">входящие</String>
+    <String id="16">исходящие</String>
+    <String id="17">без ответов</String>
+    <String id="18">Список вызовов</String>
+    <String id="19">новых</String>
+    <String id="20">Телефонная книга</String>
+    <String id="23">Ошибка</String>
+    <String id="24">Пароль к FRITZ!Box и путь к голосовому ящику не указаны в настройках!</String>
+    <String id="25">Обновить</String>
+    <String id="26">на</String>
+    <String id="27">Cообщение</String>
+    <String id="28">Телефон</String>
+    <String id="29">дом.</String>
+    <String id="30">моб.</String>
+    <String id="31">раб.</String>
+  </Section>
+</Language>

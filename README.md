@@ -7,7 +7,7 @@ AnyCPU, so the same DLL runs in both clients.
 
 ## Installation
 
-Ready-made package: `dist/FritzBox.mpe1` - install it from MediaPortal Configuration via
+Ready-made package: `dist/FritzBox-1.0.1.0-MP139.mpe1` - install it from MediaPortal Configuration via
 *Extensions -> File -> Install package*.
 
 ## Building
@@ -24,7 +24,12 @@ msbuild FritzBox/FritzBox.csproj /t:Rebuild /p:Configuration=Release /p:Platform
 ## Status
 
 * builds against MediaPortal 1.39 (Release) with 0 errors
-* window 464554871 opens and renders the FRITZ!Box Manager Titan layout in the MediaPortal 1.39 test client
+* window 464554871 opens and renders the FRITZ!Box Manager layout in the MediaPortal 1.39 test client
 * package passes release preflight and portable client smoke test
+
+## Skins
+
+The package ships only the plugin payload (DLL and language files) and no `%Skin%`
+files. The maintained MediaPortal 1.39 skins carry this plugin's layouts and media.
 
 Origin and licence: see `NOTICE.md`.
