@@ -34,3 +34,15 @@ The package ships only the plugin payload (DLL and language files) and no `%Skin
 files. The maintained MediaPortal 1.39 skins carry this plugin's layouts and media.
 
 Origin and licence: see `NOTICE.md`.
+
+<!-- final-verification-screenshots -->
+## Screenshots
+
+Curated screenshots from the MediaPortal 1.39 end-to-end verification (FritzBox, x64, seeded test data):
+
+| Skin | View | Screenshot |
+| --- | --- | --- |
+| Apollo | Main window | ![FritzBox – Apollo – Main window](docs/screenshots/x64-Apollo-main-01.png) |
+| Apollo | Interaction state | ![FritzBox – Apollo – Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
+| Ares | Main window | ![FritzBox – Ares – Main window](docs/screenshots/x64-Ares-main-01.png) |
+| Ares | Interaction state | ![FritzBox – Ares – Interaction state](docs/screenshots/x64-Ares-interact-02.png) |
