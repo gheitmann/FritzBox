@@ -7,7 +7,7 @@ AnyCPU, so the same DLL runs in both clients.
 
 ## Installation
 
-Ready-made package: `dist/FritzBox-1.0.1.0-MP139.mpe1` - install it from MediaPortal Configuration via
+Ready-made package: `dist/FritzBox-1.0.2.0-MP139.mpe1` - install it from MediaPortal Configuration via
 *Extensions -> File -> Install package*.
 
 ## Building
@@ -24,6 +24,7 @@ msbuild FritzBox/FritzBox.csproj /t:Rebuild /p:Configuration=Release /p:Platform
 ## Status
 
 * builds against MediaPortal 1.39 (Release) with 0 errors
+* language files install to %Language%\FritzBox Manager (1.0.2.0)
 * window 464554871 opens and renders the FRITZ!Box Manager layout in the MediaPortal 1.39 test client
 * package passes release preflight and portable client smoke test
 
