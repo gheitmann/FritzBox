@@ -38,11 +38,11 @@ Origin and licence: see `NOTICE.md`.
 <!-- final-verification-screenshots -->
 ## Screenshots
 
-Curated screenshots from the MediaPortal 1.39 end-to-end verification (FritzBox, x64, seeded test data):
+Curated fullscreen screenshots from the MediaPortal 1.39 end-to-end verification (FritzBox, x64, 1920x1080, seeded test data):
 
 | Skin | View | Screenshot |
 | --- | --- | --- |
-| Apollo | Main window | ![FritzBox – Apollo – Main window](Docs/screenshots/x64-Apollo-main-01.png) |
-| Apollo | Interaction state | ![FritzBox – Apollo – Interaction state](Docs/screenshots/x64-Apollo-interact-02.png) |
-| Ares | Main window | ![FritzBox – Ares – Main window](Docs/screenshots/x64-Ares-main-01.png) |
-| Ares | Interaction state | ![FritzBox – Ares – Interaction state](Docs/screenshots/x64-Ares-interact-02.png) |
+| Apollo | Interaction state | ![FritzBox - Apollo - Interaction state](Docs/screenshots/x64-Apollo-interact-02.png) |
+| Apollo | Main window | ![FritzBox - Apollo - Main window](Docs/screenshots/x64-Apollo-main-01.png) |
+| Ares | Interaction state | ![FritzBox - Ares - Interaction state](Docs/screenshots/x64-Ares-interact-02.png) |
+| Ares | Main window | ![FritzBox - Ares - Main window](Docs/screenshots/x64-Ares-main-01.png) |
