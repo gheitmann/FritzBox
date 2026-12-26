@@ -42,7 +42,7 @@ Curated screenshots from the MediaPortal 1.39 end-to-end verification (FritzBox,
 
 | Skin | View | Screenshot |
 | --- | --- | --- |
-| Apollo | Main window | ![FritzBox – Apollo – Main window](docs/screenshots/x64-Apollo-main-01.png) |
-| Apollo | Interaction state | ![FritzBox – Apollo – Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
-| Ares | Main window | ![FritzBox – Ares – Main window](docs/screenshots/x64-Ares-main-01.png) |
-| Ares | Interaction state | ![FritzBox – Ares – Interaction state](docs/screenshots/x64-Ares-interact-02.png) |
+| Apollo | Main window | ![FritzBox – Apollo – Main window](Docs/screenshots/x64-Apollo-main-01.png) |
+| Apollo | Interaction state | ![FritzBox – Apollo – Interaction state](Docs/screenshots/x64-Apollo-interact-02.png) |
+| Ares | Main window | ![FritzBox – Ares – Main window](Docs/screenshots/x64-Ares-main-01.png) |
+| Ares | Interaction state | ![FritzBox – Ares – Interaction state](Docs/screenshots/x64-Ares-interact-02.png) |
